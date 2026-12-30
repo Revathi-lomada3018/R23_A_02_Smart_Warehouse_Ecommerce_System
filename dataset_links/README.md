@@ -1,13 +1,22 @@
-# Dataset Links
+# Dataset Information
 
-This folder contains the dataset sources and links used for the Smart Warehouse and E-Commerce System project.
+## Project Name
+Smart Warehouse and E-Commerce System (QuickKart)
 
-## Dataset Information
+## Data Source
+Firebase Cloud Firestore
 
-- Project: Smart Warehouse and E-Commerce System
-- Application: QuickKart
-- Dataset Sources: Dataset links will be added here.
+## Database Description
+The application uses Cloud Firestore as its cloud database to store and manage application data.
 
-## Purpose
+## Data Management
+- Product information
+- User-related information
+- E-commerce application data
 
-The dataset information is maintained for project reference and documentation.
+## Technology Used
+- Firebase Authentication
+- Cloud Firestore
+
+## Note
+This project uses Firebase Firestore for data storage and management instead of an external downloadable dataset.
